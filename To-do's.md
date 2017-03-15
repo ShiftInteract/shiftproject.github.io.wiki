@@ -13,6 +13,7 @@ These are the **website** to-do's as of 3/15/2017, with the required languages f
 
 
 Here are tasks associated with the project as a whole, not necessarily the website:
+* _write a tagline and also a full mission statement!!_
 * research studies, anecdotes, data, etc
 * find out to what extent we need to cite, give copyright acknowledgement, and copyright our own stuff
 * research/plan what kind of platform we should use to post articles
