@@ -12,9 +12,4 @@ These are the **website** to-do's as of 3/15/2017, with the required languages f
 * decide on two or three fonts to use universally throughout the website (CSS)  
 
 
-Here are tasks associated with the project as a whole, not necessarily the website:
-* _write a tagline and also a full mission statement!!_
-* research studies, anecdotes, data, etc
-* find out to what extent we need to cite, give copyright acknowledgement, and copyright our own stuff
-* plan when/how we could get some headshots and/or short video clips of the three of us to put on the About page
 
