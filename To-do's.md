@@ -10,6 +10,6 @@ These are the **website** to-do's as of 3/15/2017, with the required languages f
 * select/add a background image or color (CSS)
 * **decide on a color scheme for the website and modify current test colors accordingly (CSS, HTML)**
 * decide on two or three fonts to use universally throughout the website (CSS)  
-
+* slight increase to body text line spacing
 
 
