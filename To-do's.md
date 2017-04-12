@@ -1,6 +1,6 @@
 Welcome to the shiftproject.github.io wiki!
 
-These are the **website** to-do's as of 3/15/2017, with the required languages for each task in parentheses:
+These are the **website** to-do's as of 4/11/2017, with the required languages for each task in parentheses:
 
 * insert logo and title (HTML, CSS) -- _resize logo!!_
 * link logo/title with "home" page (HTML)
